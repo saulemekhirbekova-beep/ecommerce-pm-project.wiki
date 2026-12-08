@@ -1,0 +1,8 @@
+* [Home](Home)
+* [Laboratoriya](Laboratoriya)
+* [Komanda](Komanda)
+* [Process](Process)
+* [Glossary](Glossary)
+* [Sheshimder](Sheshimder)
+* [Qabyldau](Qabyldau)
+* [Bailanys](Bailanys)
